@@ -1,10 +1,7 @@
-<p align="center">
-  <a href="https://averlok.com"><img src="https://raw.githubusercontent.com/averlok-hq/.github/main/profile/averlok.png" width="96" height="96" alt="Averlok"></a>
-</p>
+<a href="https://averlok.com"><img src="https://raw.githubusercontent.com/averlok-hq/.github/main/profile/sovereign.png" width="100%" alt="Averlok — Sovereign Cyber AI Post-Training"></a>
 
-<h1 align="center">Averlok</h1>
-<p align="center"><strong>Sovereign Cyber AI Post-Training</strong></p>
+### Your model, trained on your data.
 
-We train AI models on your cybersecurity data to make decisions the way your team does. You choose the model, approve the training data, and control where the model runs.
+Averlok trains specialised cyber AI models for governments and enterprises. You choose the model, approve the training data, and control where it runs.
 
-[Visit Averlok](https://averlok.com) · [Read the capability brief (PDF)](https://averlok.com/Averlok-Sovereign-Cyber-AI.pdf) · [Request a briefing](https://averlok.com/#contact)
+[**Request a briefing**](https://averlok.com/#contact) · [Read the brief (PDF)](https://averlok.com/Averlok-Sovereign-Cyber-AI.pdf)
