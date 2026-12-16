@@ -1,7 +1,16 @@
-<a href="https://averlok.com"><img src="https://raw.githubusercontent.com/averlok-hq/.github/main/profile/sovereign.png" width="100%" alt="Averlok — Sovereign Cyber AI Post-Training"></a>
+<a href="https://averlok.com/"><img src="https://raw.githubusercontent.com/averlok-hq/.github/main/profile/foundry.png" width="100%" alt="Averlok — Sovereign cyber AI. Your edge, encoded."></a>
 
-### Your model, trained on your data.
+## Train, serve and continuously improve cyber models you own.
 
-Averlok trains specialised cyber AI models for governments and enterprises. You choose the model, approve the training data, and control where it runs.
+Averlok brings cyber ranges, model training and inference together on one platform. Our researchers work alongside your engineers, from the first training run to each release.
 
-[**Request a briefing**](https://averlok.com/#contact) · [Read the brief (PDF)](https://averlok.com/Averlok-Sovereign-Cyber-AI.pdf)
+**01 / Train**<br>
+Turn approved playbooks and analyst decisions into exercises in an isolated replica of your environment. Score what the model achieved and whether it stayed within the permissions you set.
+
+**02 / Serve**<br>
+Run your model on managed infrastructure, on your own cluster or on supported offline devices. Choose the balance of speed, accuracy and cost your workload needs.
+
+**03 / Improve**<br>
+Use analyst corrections to build the next training set. Compare versions on unseen cases and check for regressions before you approve an update.
+
+[**Request a briefing ↗**](https://averlok.com/#contact)  ·  [Inside the foundry](https://averlok.com/#foundry)  ·  [Technical brief](https://averlok.com/capability-brief)
